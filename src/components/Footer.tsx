@@ -43,9 +43,6 @@ export function Footer() {
             </ul>
           </div>
         </div>
-        <div className="mt-10 border-t pt-6 text-center text-sm text-muted-foreground">
-          © {new Date().getFullYear()} OfflineXP. All rights reserved.
-        </div>
       </div>
     </footer>
   );
